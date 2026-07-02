@@ -1,0 +1,8 @@
+{
+  "appId": "com.hantellog.app",
+  "appName": "Hantellog",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "http"
+  }
+}
